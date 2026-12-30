@@ -1,0 +1,54 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--color-navy);
+    letter-spacing: -0.015em;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+  .text-display {
+    @apply text-2xl sm:text-3xl font-bold tracking-tight text-navy;
+  }
+  .text-heading {
+    @apply text-lg sm:text-xl font-semibold tracking-tight text-navy;
+  }
+  .text-subheading {
+    @apply text-sm sm:text-base font-semibold text-navy;
+  }
+  .text-caption {
+    @apply text-xs text-slate-500;
+  }
+}
